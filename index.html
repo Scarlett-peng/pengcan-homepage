@@ -334,9 +334,29 @@
     .about-grid,.skills-grid{grid-template-columns:1fr;}
     .works-grid{grid-template-columns:1fr;}
     .hero h1{font-size:44px;}
-    nav{gap:2px;padding:8px 10px;top:10px;max-width:calc(100% - 20px);overflow-x:auto;}
+    nav{
+      gap:2px;padding:8px 10px;top:10px;
+      left:10px;right:10px;transform:none;max-width:none;
+      justify-content:flex-start;overflow-x:auto;overflow-y:hidden;
+      -webkit-overflow-scrolling:touch;
+    }
     nav .brand{display:none;}
     nav a{font-size:13px;padding:6px 11px;}
+    .themes{flex:none;margin-left:2px;padding-left:6px;gap:5px;}
+    .themes button{width:13px;height:13px;}
+    .wrap{padding:0 18px;}
+    header.hero{padding:110px 18px 70px;}
+    .hero-inner{max-width:100%;width:100%;}
+    .typed{font-size:16px;}
+    .tags{gap:8px;margin-top:22px;}
+    .tag{font-size:12px;padding:6px 13px;}
+    .hero-actions{margin-top:30px;gap:10px;}
+    .btn{padding:12px 24px;font-size:14px;}
+    .hero-stats{max-width:100%;width:100%;margin-top:38px;}
+    .hero-stats div{padding:14px 8px;}
+    .hero-stats b{font-size:19px;}
+    .hero-stats span{font-size:11px;letter-spacing:.04em;}
+    .card{padding:24px 20px;}
     .song{grid-template-columns:38px 1fr;row-gap:8px;}
     .song .why{grid-column:1/-1;text-align:left;max-width:none;}
   }
